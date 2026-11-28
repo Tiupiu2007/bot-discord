@@ -46,7 +46,7 @@ A Discord music bot powered by Lavalink. Simple to deploy, easy to use.
 - A Discord bot token from the [Developer Portal](https://discord.com/developers/applications)
 - [Docker](https://docs.docker.com/get-docker/) installed
 
-When creating your bot, enable **all 3 Privileged Gateway Intents** (Presence, Server Members, Message Content).
+The bot only needs the non-privileged `Guilds` and `GuildVoiceStates` intents. You do not need to enable privileged Gateway Intents.
 
 ### Option A: Deploy with Docker (recommended)
 
