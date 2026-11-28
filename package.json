@@ -1,0 +1,47 @@
+{
+  "name": "beatdock",
+  "version": "2.11.1",
+  "description": "A modern and efficient Discord music bot with slash commands, multi-language support, and Docker deployment.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node scripts/test-autoplay.js && node scripts/test-resilience.js",
+    "docker:build": "docker build -t beatdock:latest .",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down",
+    "docker:update": "docker compose pull && docker compose up -d --force-recreate",
+    "docker:logs": "docker compose logs -f"
+  },
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "music",
+    "music-bot",
+    "bot",
+    "lavalink",
+    "youtube",
+    "spotify",
+    "docker",
+    "nodejs"
+  ],
+  "author": "Lázaro <lazaro98@duck.com>",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/albertgmz/BeatDock.git"
+  },
+  "bugs": {
+    "url": "https://github.com/albertgmz/BeatDock/issues"
+  },
+  "homepage": "https://github.com/albertgmz/BeatDock#readme",
+  "engines": {
+    "node": ">=22.16.0",
+    "npm": ">=11.4.2"
+  },
+  "dependencies": {
+    "discord.js": "^14.27.0",
+    "dotenv": "^17.4.2",
+    "lavalink-client": "^2.11.0",
+    "picocolors": "^1.1.1"
+  }
+}
